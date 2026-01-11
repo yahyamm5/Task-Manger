@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth-container" class="container">
+        <form id="signup-form">
+            <h2>Create Account</h2>
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <div id="dashboard-container" class="container hidden">
+        <header>
+            <h1>Welcome, <span id="user-display">User</span>!</h1>
+            <button id="logout-btn">Logout</button>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">Total Tasks: <span id="total-count">0</span></div>
+            <div class="stat-card">Completed: <span id="done-count">0</span></div>
+        </section>
+
+        <section class="todo-input">
+            <input type="text" id="todo-input" placeholder="What needs to be done?">
+            <button id="add-btn">Add Task</button>
+        </section>
+
+        <ul id="todo-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
